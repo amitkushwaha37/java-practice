@@ -1,0 +1,30 @@
+package Revision_19122025.loop;
+
+import java.io.FileReader;
+import java.io.IOException;
+
+public class rev {
+
+	public static void main(String[] args) {
+		
+		
+		
+		 StringBuilder sb = new StringBuilder();
+
+	        // Step 1: Append values (mutable object)
+	        sb.append("Order Id: ");
+	        sb.append(101);
+
+	        // Step 2: More appends
+	        sb.append(", Status: ");
+	        sb.append("SUCCESS");
+
+	        // Step 3: Convert to String
+	        String result = sb.toString();
+	        System.out.println(sb);
+
+	        System.out.println(result);
+}
+	
+	
+}

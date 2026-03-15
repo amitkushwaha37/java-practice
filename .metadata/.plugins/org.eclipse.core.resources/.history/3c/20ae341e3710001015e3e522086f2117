@@ -1,0 +1,38 @@
+package javaEditable;
+
+// This program prints all prime numbers from 1 to 100.
+
+public class Delete {
+	public static boolean square(int n ) {
+		for (int i = 1; i <= n; i++) {
+			if(i * i ==n) {
+				
+				return true;
+			}
+		}
+		return false;
+	}
+	
+	public static boolean cube(int a) {
+		for(int i = 1; i <= a; i++) {
+			if(a == i*i*i) {
+				return true;
+			}
+		}
+		return false;
+	}
+	
+    public static void main(String[] args) {
+       int count = 0;
+    	
+    	for(int i = 1 ; i<=10;i++) {
+    		if(square(i)) {
+    			count++;
+    		}else if(cube(i)){
+    			count++;
+    		}
+    	}
+    	System.out.println(count);
+    	
+    }
+}

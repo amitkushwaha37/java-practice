@@ -1,0 +1,21 @@
+package javaEditable;
+
+// This program prints all prime numbers from 1 to 100.
+
+public class Delete {
+	public static void main(String [] args) {
+	String	s1 = "1A2B";
+		String s2 = s1.toLowerCase();
+		System.out.println(s1 == s2);
+		
+		
+		String s3 = s1.toUpperCase();
+		System.out.println(s1 == s3);
+		
+		
+		s1 = "a1b1c1a2b2c2";
+		
+		s2 = s1.replaceAll("[a-z]", "x");
+		System.out.println(s2);
+    }
+}

@@ -1,0 +1,39 @@
+package Revision_19122025.loop;
+
+class employee implements Cloneable {
+
+	int id = 10;
+	
+	
+	
+	public employee(int id) {
+		
+		this.id = id;
+	}
+
+
+
+	@Override
+	public String toString() {
+		return "employee [id=" + id + "]";
+	}
+
+
+
+	protected Object clone() throws CloneNotSupportedException {
+		return super.clone();
+	}
+
+}
+
+public class rev {
+
+	public static void main(String[] args) throws CloneNotSupportedException {
+
+		employee e = new employee(10);
+		
+		employee em = (employee) e.clone();
+		System.out.println(e);
+		System.out.println(em);
+	}
+}

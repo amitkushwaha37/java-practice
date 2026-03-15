@@ -1,0 +1,32 @@
+package Revision_19122025.loop;
+
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.ObjectOutputStream;
+import java.io.Serializable;
+
+class amit{
+	
+	String name;
+	int rollno;
+	
+	amit(String name,int rollno){
+		this.name = name;
+		this.rollno = rollno;
+	}
+	
+}
+
+public class Q2_Forloop{
+	public static void main(String[] args) throws Exception {
+		amit a = new amit("rj", 10);
+		
+		FileOutputStream f = new FileOutputStream("student.txt");
+		ObjectOutputStream o = new ObjectOutputStream(f);
+		o.writeObject(a);
+		o.close();
+		f.close();
+		System.out.println("Object serialized successfully");
+	}
+	
+}

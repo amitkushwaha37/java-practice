@@ -1,0 +1,10 @@
+package Multithreading.threadCommunication;
+
+public class ThreadCommunication {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

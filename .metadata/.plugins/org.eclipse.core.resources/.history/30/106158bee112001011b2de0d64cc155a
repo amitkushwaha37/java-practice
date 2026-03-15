@@ -1,0 +1,36 @@
+package javaEditable;
+
+//check if the number is happy number or not.
+//digits ke square ka sum = 1 then it is happy number.
+//if digits ke square ka sum =4 then its is not a happy number.
+
+
+public class Delete {
+	public static void main(String [] args) {
+	
+		int n = 19;
+		
+		while(n != 1 && n != 4) {
+			n=square(n);
+		}
+		if (n ==1) {
+			System.out.println("Happy");
+		}
+		else {
+			System.out.println("not happy");
+		}
+		
+	}
+	
+	public static int square(int a) {
+		
+		int sum = 0;
+		
+		while (a != 0) {
+			int d = a % 10;
+			sum = sum + (d * d);
+			a = a/ 10;
+		}
+		return sum;
+	}
+}

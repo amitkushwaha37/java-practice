@@ -1,0 +1,38 @@
+package Java8;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class Streams {
+
+	public static void main(String[] args) {
+		
+		//Even Number 
+		
+		List<Integer> even = Arrays.asList(44,333,65,23,765,342);
+		
+		//by using predicate predefined Functional
+		Predicate<Integer> pre = s -> s % 2==0;
+		
+		for (Integer integer : even) {
+			System.out.println(pre.test(integer));
+		}
+		System.out.println("--------------");
+		even.forEach(i -> System.out.println(pre.test(i)));
+		System.out.println("=================");
+		
+		//using stream
+		//filter() DOES use a Predicate, Predicate STILL returns true or false
+		//filter() returns the true ELEMENT, not the boolean
+		even.stream().filter(n -> n % 2==0).forEach(System.out::println);
+	List<Integer> even1	=even.stream().filter(n -> n % 2==0).collect(Collectors.toList());
+	
+	System.out.println(even1);
+	even1.forEach(q->System.out.println(q));
+	even1.forEach(System.out::println);
+	
+	}
+
+}

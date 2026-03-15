@@ -1,0 +1,9 @@
+package MultiTasking;
+
+public class P05_Synchronizing_Deadlock {
+
+	public static void main(String[] args) {
+
+	}
+
+}

@@ -1,0 +1,17 @@
+package LogicalQuestionPractice;
+
+public class CheckIfPerfectSquare {
+
+	public static void main(String[] args) {
+		
+		int n=16;
+		
+		for (int i = 0; i <=16; i++) {
+			if(i * i==n) {
+				System.out.println("perfect square");
+			}
+		}
+
+	}
+
+}

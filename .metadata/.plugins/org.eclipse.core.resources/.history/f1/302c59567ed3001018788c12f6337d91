@@ -1,0 +1,13 @@
+package Multithreading.lambda;
+
+public class LambdaExpression {
+
+	public static void main(String[] args) {
+		 
+		Runnable r = () -> System.out.println("Hello");
+		Thread t1 = new Thread(r);
+		t1.start();
+
+	}
+
+}

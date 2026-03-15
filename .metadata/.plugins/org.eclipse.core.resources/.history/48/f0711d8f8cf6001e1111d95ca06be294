@@ -1,0 +1,41 @@
+package JavaRevision;
+
+public class P06_constructorOverloading {
+
+	String name;
+	String country;
+	int age;
+	int year;
+	
+	P06_constructorOverloading(String name,String country,int age,int year){
+		this.name = name;
+		this.age = age;
+		this.year = year;
+		this.country = country;
+	}
+	P06_constructorOverloading(String country,int age,int year){
+		this.age = age;
+		this.year = year;
+		this.country = country;
+	}
+	P06_constructorOverloading(int age,int year){
+		this.age = age;
+		this.year = year;
+	}
+	P06_constructorOverloading(int year){
+		this.year = year;
+	}
+	public static void main(String[] args) {
+		P06_constructorOverloading ref1 = new P06_constructorOverloading("sumit","India",23,2024);
+		P06_constructorOverloading ref2 = new P06_constructorOverloading("america",45,2025);
+		P06_constructorOverloading ref3 = new P06_constructorOverloading(66,2026);
+		P06_constructorOverloading ref4 = new P06_constructorOverloading(2027);
+		
+		System.out.println("person 1:" + ref1.name + " " + ref1.country + " " + ref1.age + " " + ref1.year);
+		System.out.println("person 2:" + ref2.country + " " + ref2.age + " " + ref2.year);
+		System.out.println("person 3:" + ref3.age + " " + ref3.year);
+		System.out.println("person 4:" + ref4.year);
+
+	}
+
+}

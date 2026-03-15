@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;BinaryQuestions.DecimalIntoBinary&apos; to &apos;P01_DecimalIntoBinary&apos;&#x0D;&#x0A;- Original project: &apos;Programming2026&apos;&#x0D;&#x0A;- Original element: &apos;BinaryQuestions.DecimalIntoBinary&apos;&#x0D;&#x0A;- Renamed element: &apos;BinaryQuestions.P01_DecimalIntoBinary&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;DecimalIntoBinary&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;BinaryQuestions{DecimalIntoBinary.java[DecimalIntoBinary" matchStrategy="1" name="P01_DecimalIntoBinary" qualified="false" references="true" similarDeclarations="false" stamp="1769256625242" textual="false" version="1.0"/>
+</session>

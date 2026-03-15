@@ -1,0 +1,29 @@
+package Arrays;
+
+//counting the number of negative integer is present in the collection or the array;
+//question screenshot is present in the Qtalk (date 17-1-24)
+import java.util.Scanner;
+
+public class P17_CountNegaiveIntegerInArray_qtalk {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int [] a = new int[n];
+		
+		for(int i = 0;i< a.length;i++) {
+			a[i] = sc.nextInt();
+		}
+		int count = 0;
+		for(int i = 0;i< a.length;i++) {
+			System.out.print(a[i] + " ");
+			if(a[i] < 0) {
+				count++;
+			}
+		}				
+		System.out.println(" ");
+		System.out.println(count);
+
+	}
+
+}

@@ -1,0 +1,29 @@
+package JavaRevision;
+
+import java.util.ArrayList;
+import java.util.ListIterator;
+
+public class P01_Iterator_ListIterator {
+
+	public static void main(String[] args) {
+		ArrayList a = new ArrayList();
+		a.add(10);
+		a.add(20);
+		a.add(30);
+		
+		ListIterator i = a.listIterator();
+		while(i.hasNext()) {
+			System.out.println(i.next());
+			a.add(99);
+		}
+		while(i.hasPrevious()) {
+			Object o = i.next();
+			if(o.equals(99)) {
+				i.remove();
+			}
+		}
+		System.out.println(a);
+		
+	}
+	
+}

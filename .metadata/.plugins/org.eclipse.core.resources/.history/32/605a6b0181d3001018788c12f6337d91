@@ -1,0 +1,27 @@
+package Multithreading.lambda;
+
+
+interface Student{
+	public String getBio(String name);
+}
+
+
+class Engineering implements Student{
+
+	@Override
+	public String getBio(String name) {
+		
+		return name + " is Engineering Student";
+	}
+	
+}
+
+ public class LambdaTest {
+
+	public static void main(String[] args) {
+		Engineering eng = new Engineering();
+		String name = eng.getBio("Amit");
+		System.out.println(name);
+	}
+
+}

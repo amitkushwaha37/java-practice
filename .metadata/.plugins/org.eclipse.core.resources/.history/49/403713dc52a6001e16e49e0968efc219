@@ -1,0 +1,12 @@
+package homePracticejava;
+
+public class typeCasting {
+
+	public static void main(String[] args) {
+		//narrowing
+		int a = 234;
+		double b = a;
+		System.out.println(b);
+	}
+
+}

@@ -1,0 +1,10 @@
+package String;
+
+public class P29_Password_is_StrongOrNot {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

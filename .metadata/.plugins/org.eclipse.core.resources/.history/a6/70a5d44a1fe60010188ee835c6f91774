@@ -1,0 +1,17 @@
+package Revision_19122025.loop;
+
+import java.io.FileReader;
+import java.io.IOException;
+
+public class rev {
+
+	public static void main(String[] args) {
+		
+		
+		
+		 
+		 System.out.println(10/0.0);
+}
+	
+	
+}

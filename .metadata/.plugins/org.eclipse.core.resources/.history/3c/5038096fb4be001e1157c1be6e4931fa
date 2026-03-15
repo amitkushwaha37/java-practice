@@ -1,0 +1,30 @@
+package javaEditable;
+
+import java.util.Scanner;
+
+public class Delete{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a[] = {1982, 1987 ,1993, 1996 ,1999, 2003, 2006 ,2007 ,2009, 2010};
+		int x = 2003;
+		
+		int sp = 0;
+		int ep = a.length - 1;
+		int mp = (sp + ep)/2;
+		
+		while(sp <= ep) {
+			if(x == a[mp]) {
+				System.out.println("element does exist");
+				break;
+			}else if(x > mp){
+				sp = mp + 1;
+			}else {
+				ep = mp -1;
+			}
+			mp = (sp + ep)/2;
+		}
+		if(sp > ep) {
+			System.out.println("element out of array");
+		}
+	}
+}

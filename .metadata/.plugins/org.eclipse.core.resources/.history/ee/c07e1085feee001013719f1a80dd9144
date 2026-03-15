@@ -1,0 +1,10 @@
+package LogicalQuestionPractice;
+
+public class DiscountOnBillProdOfSumOfEvenAndOdd {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

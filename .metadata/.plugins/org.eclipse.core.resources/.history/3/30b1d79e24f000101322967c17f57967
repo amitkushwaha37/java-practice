@@ -1,0 +1,65 @@
+package Java8;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+class Student{
+	int marks;
+	
+	Student(int Marks){
+		this.marks=marks;
+	}
+}
+
+public class Streams {
+
+	public static void main(String[] args) {
+		
+		//Even Number 
+		
+		List<Integer> even = Arrays.asList(44,333,65,23,765,342);
+		
+		//by using predicate predefined Functional
+		Predicate<Integer> pre = s -> s % 2==0;
+		
+		for (Integer integer : even) {
+			System.out.println(pre.test(integer));
+		}
+		System.out.println("--------------");
+		even.forEach(i -> System.out.println(pre.test(i)));
+		System.out.println("=================");
+		
+		//using stream
+		//filter() DOES use a Predicate, Predicate STILL returns true or false
+		//filter() returns the true ELEMENT, not the boolean
+		
+		//You cannot reuse the result  one this use beacuse we not store it
+		even.stream().filter(n -> n % 2==0).forEach(System.out::println);
+		
+		//Predicate Stored in Variable
+		even.stream().filter(pre).forEach(x -> System.out.println(x));
+		
+		//. result stored in List ,   You want to reuse the filtered data collect()
+		List<Integer> even1	=even.stream().filter(n -> n % 2==0).collect(Collectors.toList());
+	
+		System.out.println(even1);
+		even1.forEach(q->System.out.println(q));
+		even1.forEach(System.out::println);
+		
+		System.out.println("===Now implement Student=====");
+		
+		List<Student> st= new ArrayList<Student>();
+		st.add(new Student(20));
+		st.add(new Student(35));
+		st.add(new Student(34));
+		st.add(new Student(50));
+		
+		
+		 st.stream().filter(n -> n.marks >= 35).forEach(x -> System.out.println(x));
+		
+	}
+
+}

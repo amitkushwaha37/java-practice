@@ -1,0 +1,115 @@
+Here’s a **clear list of Java 8 topics** in a logical learning order — so you can tick them off as you go.
+
+---
+
+## **1. Core Java Refresher (Pre-Java 8 basics you must know)**
+
+Before diving into Java 8 features, ensure you’re solid on:
+
+* Classes, objects, methods
+* Inheritance, polymorphism, encapsulation
+* Interfaces & abstract classes
+* Collections Framework (List, Set, Map, Iterator)
+* Generics
+* Exception handling
+* Basic I/O (java.io, java.nio)
+
+---
+
+## **2. Functional Programming Basics in Java 8**
+
+* What is functional programming in Java
+* **Functional Interfaces**
+
+  * `@FunctionalInterface` annotation
+  * Built-in ones in `java.util.function` package (`Predicate`, `Function`, `Supplier`, `Consumer`, `BiFunction`, etc.)
+* **Lambda Expressions**
+
+  * Syntax, parameter rules, return rules
+  * Variable capturing & effectively final variables
+* **Method References**
+
+  * Static method reference (`ClassName::staticMethod`)
+  * Instance method reference (`instance::methodName`)
+  * Constructor reference (`ClassName::new`)
+
+---
+
+## **3. Streams API**
+
+* **Introduction to Streams** (difference between Collection & Stream)
+* Creating Streams (`stream()`, `of()`, `Arrays.stream()`, infinite streams with `iterate()` / `generate()`)
+* **Intermediate Operations**
+
+  * `filter`, `map`, `flatMap`
+  * `distinct`, `sorted`, `peek`
+  * `limit`, `skip`
+* **Terminal Operations**
+
+  * `forEach`, `collect`, `reduce`
+  * Matching (`anyMatch`, `allMatch`, `noneMatch`)
+  * `count`, `findFirst`, `findAny`, `min`, `max`
+* **Collectors**
+
+  * `toList`, `toSet`, `toMap`
+  * `joining`, `groupingBy`, `partitioningBy`, `counting`, `mapping`
+* Parallel Streams & performance considerations
+
+---
+
+## **4. Optional Class**
+
+* Why `Optional` was introduced
+* Creating Optionals (`of`, `ofNullable`, `empty`)
+* Methods: `isPresent`, `ifPresent`, `orElse`, `orElseGet`, `orElseThrow`, `map`, `flatMap`, `filter`
+* Avoiding `NullPointerException` with Optional
+
+---
+
+## **5. Date and Time API (`java.time`)**
+
+* New classes: `LocalDate`, `LocalTime`, `LocalDateTime`, `ZonedDateTime`
+* Immutable nature
+* Parsing & Formatting with `DateTimeFormatter`
+* Period & Duration
+* Instant (machine timestamp)
+* ZoneId & ZoneOffset
+
+---
+
+## **6. Default and Static Methods in Interfaces**
+
+* Adding new methods to interfaces without breaking existing code
+* When to use default methods
+* Static methods in interfaces
+
+---
+
+## **7. New Collections & Map Enhancements**
+
+* `forEach` method in `Iterable` and `Map`
+* `removeIf` in Collections
+* `replaceAll`, `compute`, `merge` in Map
+* `sort` in List (with lambdas)
+
+---
+
+## **8. Concurrency Enhancements**
+
+* `CompletableFuture` basics
+* `parallelStream` vs traditional multithreading
+* `java.util.concurrent` updates
+
+---
+
+## **9. Miscellaneous Java 8 Features**
+
+* Type inference improvements (diamond operator in anonymous classes)
+* Repeatable annotations
+* Method parameter reflection
+
+---
+
+If you want, I can turn this into a **learning roadmap with exercises and small projects** so you can *actually* learn Java 8 hands-on instead of just reading theory. That way, after each topic, you’ll have a working code example.
+
+Do you want me to prepare that roadmap?

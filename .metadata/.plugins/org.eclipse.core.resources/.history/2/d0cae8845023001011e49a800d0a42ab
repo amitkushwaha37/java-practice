@@ -1,0 +1,36 @@
+package javaEditable;
+
+import java.util.Arrays;
+
+//import java.util.Arrays;
+
+//import java.util.Scanner;
+
+public class Delete {
+	public static void main(String[] args) {
+		
+		int a[] = { 8, 7, 4, 3, 5, 2};
+		
+//		8 > 7; 8 > 4; 8 > 3; 8 > 5; 8 > 2
+//		7 > 4; 7 > 3; 7 > 5; 7 > 2
+//		4
+//		3
+//		5
+//		2
+		boolean isLeader;
+		for (int i = 0; i < a.length; i++) {
+			
+			 isLeader = true;
+			for (int j = i+1; j < a.length; j++) {
+				if(a[i] < a[j]) {
+					isLeader = false;
+					break;
+				}
+			}
+			if(isLeader == false) {
+				System.out.println(a[i] +" "+ isLeader);
+			}
+		}
+		
+	}
+}

@@ -1,0 +1,9 @@
+package javaEditable;
+
+public class HPMaximumAndMinimum {
+
+	public static void main(String[] args) {
+		
+	}
+
+}

@@ -1,0 +1,29 @@
+package JavaRevision;
+
+public class P06_constructorOverloading {
+
+	String name;
+	String country;
+	int age;
+	int year;
+	
+	P06_constructorOverloading(String name,String country,int age,int year){
+		this.name = name;
+	}
+	P06_constructorOverloading(String country,int age,int year){
+		this();
+		this.country = country;
+	}
+	P06_constructorOverloading(int age,int year){
+		this();
+		this.age = age;
+	}
+	P06_constructorOverloading(int year){
+		this();
+		this.year = year;
+	}
+	public static void main(String[] args) {
+		
+	}
+
+}

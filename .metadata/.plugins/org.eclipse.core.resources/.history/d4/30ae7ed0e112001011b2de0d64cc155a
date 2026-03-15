@@ -1,0 +1,21 @@
+package javaEditable;
+
+//check if the number is happy number or not.
+//digits ke square ka sum = 1 then it is happy number.
+//if digits ke square ka sum =4 then its is not a happy number.
+
+
+public class Delete {
+	public static void main(String [] args) {
+	
+		int a = 0;
+		int b = 1;
+		int c= 0;
+		for (int i = 1; i <=10 ; i++) {
+			c = a + b;
+			b= a;
+			b= c;
+		}
+		System.out.println(c);
+	}
+}

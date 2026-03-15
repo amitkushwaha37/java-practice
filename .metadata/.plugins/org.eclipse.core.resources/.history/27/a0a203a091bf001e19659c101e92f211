@@ -1,0 +1,14 @@
+package Multidimensional_Array_Practice;
+
+public class P1_Rotate_Matrix_Elements {
+
+	public static void main(String[] args) {
+		int[][] a = {
+	            {1, 2, 3},
+	            {4, 5, 6},
+	            {7, 8, 9}
+	         };
+	        
+	}
+
+}

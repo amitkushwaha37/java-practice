@@ -1,0 +1,28 @@
+package Arrays;
+
+public class P24_PalindromeArray {
+
+	public static void main(String[] args) {
+		int a[] = {5, 8, 4, 8, 5};
+		
+		boolean isPalindrome = true;
+		
+		int i =0;//start
+		int j = a.length - 1;//end
+		
+		while(i < j) {
+			if(a[i] != a[j]) {
+				isPalindrome =false;
+				break;
+			}
+			i++;
+			j--;
+		}
+		if(isPalindrome) {
+			System.out.println("its is palindrome");
+		}else {
+			System.out.println("its not a palindrome");
+		}
+	}
+
+}

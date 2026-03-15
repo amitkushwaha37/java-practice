@@ -1,0 +1,25 @@
+package javaEditable;
+
+public class Delete{
+	public static void main(String[] args) {
+		 char x[ ] = {'m', 'n', 'o', 'p' };
+	     char y[ ] = {'m', 'n', 'o', 'e' ,'p'};
+	     
+	     boolean isSame = true;
+	     
+	     if(x.length != y.length) {
+	    	System.out.println("length of arrays are not same");
+	     }
+		for (int i = 0; i < x.length; i++) {
+			if(x[i] != y[i]) {
+				isSame = false;
+			}
+		}
+		if (isSame) {
+            System.out.println("The arrays X and Y are identical.");
+            break;
+        } else {
+            System.out.println("The arrays X and Y are not identical.");
+        }
+	}
+}

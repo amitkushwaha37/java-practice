@@ -1,0 +1,21 @@
+package javaEditable;
+
+
+public class Delete {
+	public static void main( String args[]) {
+		char x[] ={'m', 'n', 'o', 'p'};
+		char y[] ={'m', 'n', 'o', 'e'};
+		
+		boolean isEqual = false;
+		for (int i = 0; i < x.length; i++) {
+			if(x[i] == y[i]) {
+				isEqual = true;
+			}
+		}
+		if(isEqual) {
+			System.out.println("element are same");
+		}else {
+			System.out.println("elements are not same");
+		}
+	}
+}

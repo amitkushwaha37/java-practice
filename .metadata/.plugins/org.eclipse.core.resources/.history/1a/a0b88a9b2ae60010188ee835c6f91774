@@ -1,0 +1,27 @@
+package Revision_19122025.loop;
+
+import java.io.FileReader;
+import java.io.IOException;
+
+
+class employee{
+  
+	public employee() {
+	System.out.println("Cons");
+	}
+}
+
+public class rev {
+
+	public static void main(String[] args) {
+		
+		employee e = (employee) Class.forName("employee").newInstance();
+		
+		
+		
+		 
+		 System.out.println(a);
+}
+	
+	
+}
