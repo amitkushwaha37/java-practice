@@ -8,7 +8,12 @@ public class test2 {
 	
 	public static void main(String[] args) {
 		
-		List<Integer> square = Arrays.asList(1,2,3,4,56,6);
-		square.stream().map(n -> n * n).forEach(n -> System.out.println(n));
+		String s1 = new String("Hello");
+		String s2 = "Hello";
+		String s3 = s1.intern();
+
+		System.out.println(s1 == s2); // false
+		System.out.println(s2 == s3); // true
+		System.out.println(s2.equals(s3));
 	}
 }
